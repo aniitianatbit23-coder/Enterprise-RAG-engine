@@ -39,7 +39,7 @@ langfuse==4.6.1
 # and unavailable inside the Linux container; device_utils.py falls back
 # to CPU automatically when torch_directml can't be imported).
 --extra-index-url https://download.pytorch.org/whl/cpu
-torch==2.4.1+cpu
+torch==2.15.0+cpu
 
 # Pinned transitive deps that commonly cause resolver drift with the
 # HF/sentence-transformers stack — keeping these matched to the tested combo.
